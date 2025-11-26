@@ -1,0 +1,160 @@
+{
+  "status": "completed",
+  "createdAt": "2025-11-26T11:21:28.715379",
+  "frontend": "react",
+  "backend": "node",
+  "prompt": "create a ecommerce website ui using html and tailwind css",
+  "completedAt": "2025-11-26T11:21:39.101571",
+  "filesGenerated": 3,
+  "structure": {
+    "path": {
+      "frontend": {
+        "type": "directory",
+        "description": "Main frontend directory"
+      },
+      "backend": {
+        "type": "directory",
+        "description": "Main backend directory"
+      },
+      "README.md": {
+        "type": "file",
+        "extension": ".md",
+        "description": "Project documentation"
+      },
+      ".gitignore": {
+        "type": "file",
+        "extension": ".gitignore",
+        "description": "Git ignore file"
+      },
+      "package.json": {
+        "type": "file",
+        "extension": ".json",
+        "description": "Frontend package file"
+      },
+      "frontend/package.json": {
+        "type": "file",
+        "extension": ".json",
+        "description": "Frontend package file"
+      },
+      "frontend/src": {
+        "type": "directory",
+        "description": "Frontend source code directory"
+      },
+      "frontend/public": {
+        "type": "directory",
+        "description": "Frontend static assets directory"
+      },
+      "frontend/src/components": {
+        "type": "directory",
+        "description": "Reusable frontend components directory"
+      },
+      "frontend/src/App.js": {
+        "type": "file",
+        "extension": ".js",
+        "description": "Frontend application entry point"
+      },
+      "frontend/src/index.js": {
+        "type": "file",
+        "extension": ".js",
+        "description": "Frontend application entry point"
+      },
+      "frontend/public/index.html": {
+        "type": "file",
+        "extension": ".html",
+        "description": "Frontend application entry point"
+      },
+      "frontend/src/styles/globals.css": {
+        "type": "file",
+        "extension": ".css",
+        "description": "Global frontend styles"
+      },
+      "frontend/src/styles/components.css": {
+        "type": "file",
+        "extension": ".css",
+        "description": "Frontend component styles"
+      },
+      "backend/package.json": {
+        "type": "file",
+        "extension": ".json",
+        "description": "Backend package file"
+      },
+      "backend/src": {
+        "type": "directory",
+        "description": "Backend source code directory"
+      },
+      "backend/src/routes": {
+        "type": "directory",
+        "description": "Backend route definitions directory"
+      },
+      "backend/src/controllers": {
+        "type": "directory",
+        "description": "Backend request handlers/controllers directory"
+      },
+      "backend/src/models": {
+        "type": "directory",
+        "description": "Backend data models directory"
+      },
+      "backend/src/middleware": {
+        "type": "directory",
+        "description": "Backend custom middleware directory"
+      },
+      "backend/src/services": {
+        "type": "directory",
+        "description": "Backend business logic services directory"
+      },
+      "backend/server.js": {
+        "type": "file",
+        "extension": ".js",
+        "description": "Backend server entry point"
+      },
+      "backend/src/routes/index.js": {
+        "type": "file",
+        "extension": ".js",
+        "description": "Backend route definitions entry point"
+      },
+      "backend/src/models/Product.js": {
+        "type": "file",
+        "extension": ".js",
+        "description": "Backend product data model"
+      },
+      "backend/src/controllers/ProductController.js": {
+        "type": "file",
+        "extension": ".js",
+        "description": "Backend product request handler"
+      },
+      "backend/src/middleware/auth.js": {
+        "type": "file",
+        "extension": ".js",
+        "description": "Backend authentication middleware"
+      },
+      "backend/src/services/ProductService.js": {
+        "type": "file",
+        "extension": ".js",
+        "description": "Backend product business logic service"
+      },
+      "tailwind.config.js": {
+        "type": "file",
+        "extension": ".js",
+        "description": "Tailwind CSS configuration file"
+      },
+      "postcss.config.js": {
+        "type": "file",
+        "extension": ".js",
+        "description": "PostCSS configuration file"
+      },
+      "tsconfig.json": {
+        "type": "file",
+        "extension": ".json",
+        "description": "TypeScript configuration file"
+      }
+    },
+    "frontend": {
+      "type": "directory",
+      "description": "Frontend directory for react"
+    },
+    "backend": {
+      "type": "directory",
+      "description": "Backend directory for node"
+    }
+  }
+}
